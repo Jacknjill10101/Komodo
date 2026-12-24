@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Komodo — On-Device AI Chat for iPhone</title>
-<meta name="description" content="Komodo 2.0: on-device AI chat for iPhone with a neural voice, characters that remember, and live weather and stocks. No accounts. No cloud. One-time Pro unlock, never a subscription.">
+<meta name="description" content="Komodo 2.0: on-device AI chat for iPhone with a neural voice, characters that remember, and live weather and stocks. No accounts. No cloud of ours. One-time Pro unlock, never a subscription.">
 <meta property="og:title" content="Komodo: On-Device AI Chat">
 <meta property="og:description" content="The on-device AI that talks back. Neural voice, characters that remember, live weather and stocks — on your iPhone, in airplane mode. One-time Pro unlock.">
 <meta property="og:type" content="website">
@@ -76,13 +76,13 @@
   .big-quote p { font-size: clamp(19px, 3vw, 26px); max-width: 640px; margin: 0 auto; letter-spacing: -0.2px; }
   .big-quote p b { color: var(--jade); font-weight: 650; }
 
-  .edge0 { background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 55%, var(--bg) 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .edge0-hero { max-width: 820px; margin: 0 auto; text-align: center; }
+  .streamed { background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 55%, var(--bg) 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .streamed-hero { max-width: 820px; margin: 0 auto; text-align: center; }
   .eyebrow { display: inline-block; margin-bottom: 16px; padding: 6px 14px; border: 1px solid var(--jade-deep);
     border-radius: 999px; color: var(--jade); font-size: 12.5px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
-  .edge0 h2 { margin-bottom: 18px; }
-  .edge0 .sub { color: var(--dim); font-size: clamp(15px, 2vw, 17.5px); max-width: 700px; margin: 0 auto; }
-  .edge0 .sub b { color: var(--text); }
+  .streamed h2 { margin-bottom: 18px; }
+  .streamed .sub { color: var(--dim); font-size: clamp(15px, 2vw, 17.5px); max-width: 700px; margin: 0 auto; }
+  .streamed .sub b { color: var(--text); }
   .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 34px 0 26px; }
   .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 10px; }
   .stat b { display: block; font-size: clamp(22px, 3.4vw, 30px); color: var(--jade); letter-spacing: -0.3px; }
@@ -155,8 +155,8 @@
   </div>
 </section>
 
-<section class="block edge0">
-  <div class="edge0-hero">
+<section class="block streamed">
+  <div class="streamed-hero">
     <div class="eyebrow">Experimental · Pro · streamed mixture-of-experts</div>
     <h2>A 35-billion-parameter model,<br>chatting on an iPhone.</h2>
     <p class="sub">Komodo's experimental streamed tier runs <b>Qwen3.6 35B-A3B</b> — a 35-billion-parameter
@@ -171,7 +171,7 @@
     <p class="fineprint">Honest fine print, because it's an experimental tier: the download is ~20.4 GB (Wi-Fi required)
     and wants ~22 GB free storage; it runs on A18 Pro and later (iPhone 16 Pro and newer); the first reply is slower
     than resident models. The streamed tier is unlocked with Komodo Pro, hidden behind the Experimental streamed models
-    toggle in Settings, and labeled research-preview inside the app.</p>
+    toggle in Settings, and labeled Experimental inside the app.</p>
   </div>
 </section>
 
@@ -187,13 +187,14 @@
 </section>
 
 <div class="band"><section class="block">
-  <h2>Three things can leave your phone.<br>You flip every switch.</h2>
+  <h2>Four things can leave your phone.<br>Every one is your call.</h2>
   <div class="exits">
     <div class="exit"><b>1 · Model downloads</b><span>Weights fetched from huggingface.co — that's how the models arrive.</span></div>
-    <div class="exit"><b>2 · Web search</b><span>The globe inside a chat. Off by default; one question at a time when you turn it on.</span></div>
-    <div class="exit"><b>3 · Your endpoints</b><span>Connect OpenAI, OpenRouter, Ollama or LM Studio if you choose to.</span></div>
+    <div class="exit"><b>2 · Live lookups</b><span>Ask for weather, a stock or nearby places and Komodo asks a public service (Open-Meteo, Yahoo Finance, Apple Maps). If you don't name a place, your approximate location is sent only to answer that request.</span></div>
+    <div class="exit"><b>3 · Web search</b><span>The globe inside a chat. Off by default; one question at a time when you turn it on.</span></div>
+    <div class="exit"><b>4 · Your endpoints</b><span>Connect OpenAI, OpenRouter, Ollama or LM Studio if you choose to.</span></div>
   </div>
-  <p class="exits-foot">Everything else — chats, characters, files — is answered on the device. Komodo collects nothing: no analytics, no diagnostics, no identifiers. There is no account to link them to, and <a href="https://github.com/Jacknjill10101/Komodo/blob/main/PRIVACY_POLICY.md" style="color:var(--jade);text-decoration:none">the one-page privacy policy</a> names all three switches. That is the whole story.</p>
+  <p class="exits-foot">Everything else — chats, characters, files, voice — is answered on the device. Komodo collects nothing: no analytics, no diagnostics, no identifiers. There is no account to link them to, and <a href="https://github.com/Jacknjill10101/Komodo/blob/main/PRIVACY_POLICY.md" style="color:var(--jade);text-decoration:none">the one-page privacy policy</a> names all four. That is the whole story.</p>
 </section></div>
 
 <section class="block">
@@ -222,7 +223,7 @@
 <div class="band"><section class="block">
   <h2>Questions people actually ask</h2>
   <div class="faq">
-    <details><summary>What's new in 2.0?</summary><p>Voice: a bundled neural text-to-speech model reads every reply aloud and dictation can send hands-free. Characters remember across chats, with scene direction and a relationship state. Live weather, stock and place cards answer without switching on web search, and more of your phone's tools work inside a chat. Large downloads now pause and resume. Plus an experimental streamed 35B mixture-of-experts model.</p></details>
+    <details><summary>What's new in 2.0?</summary><p>Voice: a bundled neural text-to-speech model reads every reply aloud and dictation can send hands-free. Characters remember across chats, with scene direction and a relationship state. Live weather, stock and place cards answer without switching on web search — they make a direct lookup to a public service only when you ask — and more of your phone's tools work inside a chat. Large downloads now pause and resume. Plus an experimental streamed 35B mixture-of-experts model.</p></details>
     <details><summary>Does the voice need the internet?</summary><p>No. Komodo bundles Kokoro-82M, a neural text-to-speech model that runs in Core ML on your iPhone. Read-aloud works in airplane mode, plays through the media audio session so the mute switch can't silence it, and takes a per-character voice or the app-wide default.</p></details>
     <details><summary>How does a 35B model fit on a phone?</summary><p>It doesn't all fit in memory at once — the mixture-of-experts weights stay on storage and are paged into the chip on demand. Expect a ~20.4 GB download, ~22 GB free storage, an A18 Pro or newer, and a slower first reply than resident models. It is experimental, Pro-gated, and off by default behind the Experimental streamed models toggle.</p></details>
     <details><summary>Is it actually as good as cloud AI?</summary><p>Different trade-off: frontier cloud models are smarter; on-device models are private and always available. Komodo's catalog is curated so that what runs well on your specific iPhone is what you see first — and Pro lets power users import any model and quantization they want.</p></details>
